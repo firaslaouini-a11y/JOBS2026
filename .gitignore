@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# Database
+*.sqlite
+*.db
+database.sqlite
+
+# Environment
+.env
+.env.local
+
+# Uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Build
+client/build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
